@@ -1,0 +1,122 @@
+@media (max-width: 1000px) {
+  .nav-links {
+    display: none;
+    width: 100%;
+    margin-top: 1rem;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+  .hero {
+    padding: 1.5rem 1rem 3rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.8rem, 6vw, 2.4rem);
+  }
+
+  .hero-image img {
+    height: auto;
+    width: 80%;
+    margin-top: 2rem;
+  }
+
+  .tagline::after {
+    width: 80%;
+  }
+
+  .comparison {
+    margin-top: -4rem;
+    padding: 0 1rem;
+    width: 95%;
+  }
+
+  .comparison-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2.5rem 2rem;
+  }
+  .layer {
+    padding: 6rem 0 4rem;
+  }
+  .layer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .layer-img img {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .features {
+    background: linear-gradient(180deg, #edf4ff 100%, #edefff 100%);
+    padding: 6rem 0 10rem;
+    display: none;
+  }
+
+  .features-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .features-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    justify-items: center;
+  }
+
+  .feature-card {
+    background: #fff;
+    border-radius: 1.875rem;
+    padding: 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 25rem;
+    transition: var(--transition);
+  }
+
+  .feature-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.07);
+  }
+
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 7rem 0 0;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .pricing-card {
+    height: 12.5rem;
+  }
+
+  .pricing-card.highlight {
+    height: 16rem;
+  }
+
+  .activation-box {
+    width: 95%;
+    padding: 1.5rem;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+
+  .site-footer {
+    padding: 6rem 1.5rem 2rem;
+  }
+}
